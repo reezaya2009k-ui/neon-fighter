@@ -284,6 +284,20 @@
 </div>
 
 <script>
+/* Protocol constants — mirrored from src/constants.js for offline use. */
+const NEON_FIGHTER_PROTOCOL =
+  "Arena action protocol with virtual joystick movement, auto-aim fire, dash, jump, electromagnetic pulse, weapon switching, waves, bosses, and roguelite upgrades";
+const NEON_FIGHTER_PROTOCOL_VERSION = "0.1.0";
+const PROTOCOL_UPGRADE_FREQUENCY = 7200; // seconds (every 2 hours)
+document.documentElement.dataset.protocol = NEON_FIGHTER_PROTOCOL;
+document.documentElement.dataset.protocolVersion = NEON_FIGHTER_PROTOCOL_VERSION;
+window.NEON_FIGHTER_CONSTANTS = Object.freeze({
+  protocol: NEON_FIGHTER_PROTOCOL,
+  protocolVersion: NEON_FIGHTER_PROTOCOL_VERSION,
+  protocolUpgradeFrequency: PROTOCOL_UPGRADE_FREQUENCY,
+});
+</script>
+<script>
 "use strict";
 /* ================= NEON FIGHTER — wave roguelite arena shooter ================= */
 const $=id=>document.getElementById(id);
